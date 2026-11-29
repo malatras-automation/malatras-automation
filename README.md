@@ -13,14 +13,14 @@ and automation**.
 | [csv_load_report](https://github.com/malatras-automation/csv_load_report) | Reads circuit currents from an Excel CSV export, checks them against the breaker rating and saves a report |
 | [excel_load_report](https://github.com/malatras-automation/excel_load_report) | Reads circuit currents, checks them against a 16 A breaker and saves an Excel report |
 | [excel_monthly_report](https://github.com/malatras-automation/excel_monthly_report) | Reads .xlsx files from the data folder, sums current (A) values per file and overall, and exports a summary report with a bar chart to summary.xlsx |
-| [pdf_invoices_report](https://github.com/malatras-automation/pdf_invoices_report) | Reads .pdf invoices from the invoices folder, extracts invoice number, issue date, total amount, and normalizes missing values to "NOT FOUND", exports a summary report to invoices_summary.xlsx |
+| [pdf_invoices_report](https://github.com/malatras-automation/pdf_invoices_report) | Reads .pdf invoices from the invoices folder, extracts invoice number, issue date, total amount, identifies duplicate and differing invoice patterns, flags questionable invoices, and normalizes missing values, exports a summary report to invoices_summary.xlsx |
 
 
 ## Skills
 
 - **Electrical:** Industrial installations, measurements, IEC 60364 / NEN 1010
 - **Python:** loops, clean and tested code, reading and writing files (TXT, CSV, Excel), openpyxl, pathlib, input validation
-- **Learning now:** Excel charts with openpyxl
+- **Learning now:** Excel charts with openpyxl, web data (requests, BeautifulSoup)
 - **Next:** PLC programming and SCADA
 
 ## Work with me
