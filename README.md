@@ -21,7 +21,7 @@ and automation**.
 
 - **Electrical:** Industrial installations, measurements, IEC 60364 / NEN 1010
 - **Python:** loops, clean and tested code, reading and writing files (TXT, CSV, Excel), openpyxl, pathlib, input validation, requests, BeautifulSoup, pdfplumber
-- **Learning now:** web data (requests, BeautifulSoup), multi-page web scraping, APIs
+- **Learning now:** multi-page web scraping, APIs
 - **Next:** PLC programming and SCADA
 
 ## Work with me
